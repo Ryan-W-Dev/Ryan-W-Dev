@@ -121,7 +121,7 @@ Business website and customer support portal for my studio.
 
 React frontend for an existing automotive parts backend, built from the product design for workshop staff and service advisors. I also built the static Astro marketing site.
 
-**Role:** Solo frontend developer · **Status:** Private
+**Role:** Solo frontend developer · **Status:** Live · [Live](https://site-mauve-seven-33.vercel.app/)
 
 - Search creation, history and result details, with complete loading and error states.
 - Contacts, team management, workspace settings and role-aware access.
