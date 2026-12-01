@@ -52,6 +52,7 @@ All projects below are solo builds.
 | **[Returns dashboard](#client-returns-and-approval-dashboard)** | Returns tracking and manufacturer approvals for a client | Next.js, Supabase, PostgreSQL | Private client app |
 | **[Reason & Render](#reason--render)** | Business website and customer support portal | Next.js, NextAuth, HubSpot | [Live](https://reasonandrender.com/) |
 | **[PartsRelay](#partsrelay)** | React frontend for an automotive parts search platform | React, TanStack Router, OpenAPI | Private |
+| **[Issue triage](#issue-triage)** | Agent, MCP server and review API that triage GitHub issues | Python, FastAPI, PostgreSQL, MCP | [Public](https://github.com/Ryan-W-Dev/issue-triage-agent) |
 | **[Portfolio](#portfolio)** | Portfolio and CV site with accessibility testing | Next.js, Motion, Playwright | [Live](https://ryanwynn.dev/) |
 
 ### Snapback
@@ -139,6 +140,18 @@ My portfolio and CV website.
 
 `Next.js` `React` `TypeScript` `Tailwind CSS` `Motion` `Playwright` `Vercel`
 
+### Issue triage
+
+Public Python tools that label GitHub issues, check for duplicates and draft a first reply. Writes are off by default.
+
+**Role:** Solo developer · **Status:** Public · [issue-triage-agent](https://github.com/Ryan-W-Dev/issue-triage-agent) · [issue-triage-mcp](https://github.com/Ryan-W-Dev/issue-triage-mcp) · [issue-triage-service](https://github.com/Ryan-W-Dev/issue-triage-service)
+
+- Command-line agent that does a dry run by default, with a label allowlist and a ten-case eval set against a fixture repo.
+- MCP server that gives any MCP client the same guarded tools.
+- FastAPI service that queues GitHub webhooks, stores a proposed decision, and waits for a person to approve it before anything is written to GitHub. A live instance runs in stub mode, with API docs at [issue-triage-service.onrender.com/docs](https://issue-triage-service.onrender.com/docs).
+
+`Python` `FastAPI` `PostgreSQL` `Docker` `MCP` `Anthropic` `GitHub API`
+
 ## Currently building
 
 - **Windows quoting and document tool:** desktop app in Tauri, Rust, React and TypeScript with Word and PDF templates, quote calculations, saved drafts, document versioning and PDF/DOCX export.
@@ -151,8 +164,8 @@ My portfolio and CV website.
 | :--- | :--- |
 | **Languages** | TypeScript, JavaScript, Python, SQL, HTML, CSS |
 | **Frontend** | React, Next.js, TanStack Start, TanStack Router, TanStack Query, Tailwind CSS, shadcn/ui, Motion |
-| **Backend and data** | Node.js, REST APIs, OpenAPI, PostgreSQL, Supabase |
-| **AI and integrations** | Azure AI Document Intelligence, LLM integrations, HubSpot, Postmark, PDF.js, ExcelJS |
+| **Backend and data** | Node.js, FastAPI, REST APIs, OpenAPI, PostgreSQL, Supabase |
+| **AI and integrations** | Azure AI Document Intelligence, Anthropic, MCP, LLM integrations, HubSpot, Postmark, PDF.js, ExcelJS |
 | **Auth and security** | Supabase Auth, NextAuth, OAuth, role-based access, multi-factor authentication |
 | **Testing** | Playwright, Vitest, BrowserStack, accessibility checks, database integration tests |
 | **Cloud and Microsoft** | Azure, Microsoft 365 |
