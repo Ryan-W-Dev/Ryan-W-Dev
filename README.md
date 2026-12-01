@@ -51,7 +51,7 @@ All projects below are solo builds.
 | **[Snapback](#snapback)** | Receipt capture and expense claims with AI field extraction | React, TanStack Start, Supabase, Azure AI | [Live](https://usesnapback.app/) |
 | **[Returns dashboard](#client-returns-and-approval-dashboard)** | Returns tracking and manufacturer approvals for a client | Next.js, Supabase, PostgreSQL | Private client app |
 | **[Reason & Render](#reason--render)** | Business website and customer support portal | Next.js, NextAuth, HubSpot | [Live](https://reasonandrender.com/) |
-| **[PartsRelay](#partsrelay)** | React frontend for an automotive parts search platform, plus an Astro marketing site | React, TanStack Router, OpenAPI, Astro | Private |
+| **[PartsRelay](#partsrelay)** | React frontend for an automotive parts search platform, plus an Astro marketing site | React, TanStack Router, OpenAPI, Astro | [Live]([https://ryanwynn.dev/](https://site-mauve-seven-33.vercel.app/) |
 | **[Issue triage](#issue-triage)** | Agent, MCP server and review API that triage GitHub issues | Python, FastAPI, PostgreSQL, MCP | [Public](https://github.com/Ryan-W-Dev/issue-triage-agent) |
 | **[Portfolio](#portfolio)** | Portfolio and CV site with accessibility testing | Next.js, Motion, Playwright | [Live](https://ryanwynn.dev/) |
 
