@@ -148,7 +148,7 @@ Public Python tools that label GitHub issues, check for duplicates and draft a f
 
 - Command-line agent that does a dry run by default, with a label allowlist and a ten-case eval set against a fixture repo.
 - MCP server that gives any MCP client the same guarded tools.
-- FastAPI service that queues GitHub webhooks, stores a proposed decision, and waits for a person to approve it before anything is written to GitHub. A live instance runs in stub mode at [issue-triage-service.onrender.com](https://issue-triage-service.onrender.com).
+- FastAPI service that queues GitHub webhooks, stores a proposed decision, and waits for a person to approve it before anything is written to GitHub. A live instance runs in stub mode, with API docs at [issue-triage-service.onrender.com/docs](https://issue-triage-service.onrender.com/docs).
 
 `Python` `FastAPI` `PostgreSQL` `Docker` `MCP` `Anthropic` `GitHub API`
 
