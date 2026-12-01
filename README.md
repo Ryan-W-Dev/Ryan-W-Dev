@@ -51,7 +51,7 @@ All projects below are solo builds.
 | **[Snapback](#snapback)** | Receipt capture and expense claims with AI field extraction | React, TanStack Start, Supabase, Azure AI | [Live](https://usesnapback.app/) |
 | **[Returns dashboard](#client-returns-and-approval-dashboard)** | Returns tracking and manufacturer approvals for a client | Next.js, Supabase, PostgreSQL | Private client app |
 | **[Reason & Render](#reason--render)** | Business website and customer support portal | Next.js, NextAuth, HubSpot | [Live](https://reasonandrender.com/) |
-| **[PartsRelay](#partsrelay)** | React frontend for an automotive parts search platform | React, TanStack Router, OpenAPI | Private |
+| **[PartsRelay](#partsrelay)** | React frontend for an automotive parts search platform, plus an Astro marketing site | React, TanStack Router, OpenAPI, Astro | Private |
 | **[Issue triage](#issue-triage)** | Agent, MCP server and review API that triage GitHub issues | Python, FastAPI, PostgreSQL, MCP | [Public](https://github.com/Ryan-W-Dev/issue-triage-agent) |
 | **[Portfolio](#portfolio)** | Portfolio and CV site with accessibility testing | Next.js, Motion, Playwright | [Live](https://ryanwynn.dev/) |
 
@@ -119,15 +119,16 @@ Business website and customer support portal for my studio.
 
 ### PartsRelay
 
-React frontend for an existing automotive parts backend, built from the product design for workshop staff and service advisers.
+React frontend for an existing automotive parts backend, built from the product design for workshop staff and service advisors. I also built the static Astro marketing site.
 
 **Role:** Solo frontend developer · **Status:** Private
 
 - Search creation, history and result details, with complete loading and error states.
 - Contacts, team management, workspace settings and role-aware access.
 - English and Italian interfaces, typed OpenAPI integration, and automated checks for sessions, permissions, forms and responsive layouts.
+- Marketing site ([live](https://site-mauve-seven-33.vercel.app/)) in English, German, French, Spanish and Italian, with product pages, a VIN check tool, guides and a journal.
 
-`React` `TypeScript` `TanStack Router` `TanStack Query` `Tailwind CSS` `OpenAPI` `Bun` `Vite`
+`React` `TypeScript` `TanStack Router` `TanStack Query` `Tailwind CSS` `OpenAPI` `Bun` `Vite` `Astro`
 
 ### Portfolio
 
