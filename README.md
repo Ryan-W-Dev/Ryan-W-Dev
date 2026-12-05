@@ -1,7 +1,7 @@
 <h1 align="center">Ryan Wynn</h1>
 
 <p align="center">
-  <strong>Full-Stack Software Engineer · AI/ML Engineer</strong><br>
+  <strong>Full-Stack Software Engineer</strong><br>
   React · Next.js · TypeScript · Node.js · PostgreSQL · Supabase · Python
 </p>
 
@@ -20,7 +20,7 @@
 
 ## About
 
-I build web apps and internal tools that people use every day, from custom apps and SaaS products to client dashboards, system integrations and AI features where they earn their place. I've delivered **7 client sites** since September 2025, and I have production tools in daily use.
+I build web apps and internal tools that people use every day, from custom apps and SaaS products to system integrations and AI features where they earn their place. I've delivered **7 client sites** since September 2025, and I have production tools in daily use.
 
 Before software I worked in operations, growth and client delivery, including founding a services business and growing it to AED 1.2M in revenue. That background shapes how I build: I start from the workflow someone actually needs, and I treat permissions, validation, error handling and accessibility as part of the feature rather than an afterthought.
 
@@ -142,20 +142,19 @@ Public Python tools that label GitHub issues, check for duplicates and draft a f
 
 - **Windows quoting and document tool:** desktop app in Tauri, Rust, React and TypeScript with Word and PDF templates, quote calculations, saved drafts, document versioning and PDF/DOCX export.
 - **Learning:** completed the Zero To Mastery Complete Python Developer certificate (July 2026). Now going deeper on machine learning, backend engineering, testing, SQL, and data structures and algorithms.
-- **Coursework:** [Web development](https://github.com/Ryan-W-Dev/Complete_Web_Developer) · [Python](https://github.com/Ryan-W-Dev/ztm-python-course)
 
 ## Tech stack
 
 | Area | Tools |
 | :--- | :--- |
-| **Languages** | TypeScript, JavaScript, Python, SQL, HTML, CSS |
+| **Languages** | TypeScript, JavaScript, Python, SQL |
 | **Frontend** | React, Next.js, TanStack Start, TanStack Router, TanStack Query, Tailwind CSS, shadcn/ui, GSAP, Lenis |
 | **Backend and data** | Node.js, FastAPI, REST APIs, OpenAPI, PostgreSQL, Supabase |
 | **AI and integrations** | Azure AI Document Intelligence, Anthropic, MCP, LLM integrations, HubSpot, Postmark, PDF.js, ExcelJS |
 | **Auth and security** | Supabase Auth, NextAuth, OAuth, role-based access, multi-factor authentication |
 | **Testing** | Playwright, Vitest, accessibility checks, database integration tests |
 | **Cloud and Microsoft** | Azure, Microsoft 365 |
-| **Delivery** | Git, GitHub Actions, Docker Compose, Vite, Bun, Vercel |
+| **Delivery** | GitHub Actions, Docker Compose, Vite, Bun, Vercel |
 | **Also used** | Tauri, Rust, Astro, Umbraco |
 
 ## Experience
