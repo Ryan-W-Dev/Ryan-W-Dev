@@ -20,9 +20,9 @@
 
 ## About
 
-I build web apps and internal tools that people use every day, from custom apps and SaaS products to system integrations and AI features where they earn their place. I've delivered **7 client sites** since September 2025, and I have production tools in daily use.
+I build web apps and internal tools that people use every day, from custom apps and SaaS products to system integrations and AI features where they earn their place. I have production tools in daily use.
 
-Before software I worked in operations, growth and client delivery, including founding a services business and growing it to AED 1.2M in revenue. That background shapes how I build: I start from the workflow someone actually needs, and I treat permissions, validation, error handling and accessibility as part of the feature rather than an afterthought.
+Before software I worked in operations, growth and client delivery, including founding and running a services business. That background shapes how I build: I start from the workflow someone actually needs, and I treat permissions, validation, error handling and accessibility as part of the feature rather than an afterthought.
 
 I use AI-assisted development every day, and I back it with code review, automated tests and manual verification before anything ships.
 
@@ -41,7 +41,7 @@ All projects below are solo builds.
 
 ### Snapback
 
-Receipt and reimbursement app for capturing documents, reviewing expenses and preparing claims. **Processes ~250 receipts a month for 15 users.**
+Receipt and reimbursement app for capturing documents, reviewing expenses and preparing claims. **Running in production.**
 
 **Role:** Solo developer · **Status:** Live · [usesnapback.app](https://usesnapback.app/)
 
@@ -62,7 +62,7 @@ Receipt and reimbursement app for capturing documents, reviewing expenses and pr
 
 ### Returns and warranty management system
 
-I built a returns and warranty management system for a private client. Each return moves from intake and inspection through manufacturer review, shipment and closure. **Used daily by a 6-person team.**
+I built a returns and warranty management system for a private client. Each return moves from intake and inspection through manufacturer review, shipment and closure. **Used daily by the client's operations team.**
 
 **Role:** Solo developer · **Status:** Private client application (client identity withheld)
 
@@ -166,8 +166,8 @@ Public Python tools that label GitHub issues, check for duplicates and draft a f
 | **Founder** | Smooth Sailing | Nov 2021 to Aug 2025 |
 | **Project Specialist** | Aspen Medical | Nov 2020 to Aug 2021 |
 
-- **Quantum Media ME:** signed 18 partnerships and built the team's internal operations tooling, which connects the CRM to partner and campaign data. I also wrote the scripts that automate reporting and built the AI tooling the content team uses.
-- **Smooth Sailing:** founded and ran a maritime services company, growing it to 8 retained clients and AED 1.2M in revenue; scoped client requirements and coordinated technical partners.
+- **Quantum Media ME:** signed partnerships and built the team's internal operations tooling, which connects the CRM to partner and campaign data. I also wrote the scripts that automate reporting and built the AI tooling the content team uses.
+- **Smooth Sailing:** founded and ran a maritime services company, scoping client requirements and coordinating technical partners.
 - **Aspen Medical:** coordinated healthcare project deployments, timelines, documentation and stakeholder communication.
 
 ## Get in touch
