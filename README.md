@@ -13,7 +13,6 @@
 <p align="center">
   <a href="https://ryanwynn.dev/"><img src="https://img.shields.io/badge/Portfolio-ryanwynn.dev-0F172A?style=for-the-badge" alt="Portfolio"></a>
   <a href="https://www.linkedin.com/in/ryan-wynn-dev"><img src="https://img.shields.io/badge/LinkedIn-ryan--wynn--dev-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <a href="https://reasonandrender.com/"><img src="https://img.shields.io/badge/Reason_%26_Render-Studio-E21E26?style=for-the-badge" alt="Reason &amp; Render"></a>
   <a href="mailto:ryan.james.wynn@gmail.com"><img src="https://img.shields.io/badge/Email-Get_in_touch-0F172A?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
 </p>
 
@@ -21,26 +20,11 @@
 
 ## About
 
-I design, build and support software that businesses run on: custom applications, SaaS products, websites, client dashboards, internal tools, system integrations, and AI features and agents. Through my studio, [Reason & Render](https://reasonandrender.com/), that extends past the application into the data, cloud, security and ongoing support behind it, with the Microsoft ecosystem (Azure, Microsoft 365) as a core platform. **7 client sites delivered**, plus production tools in daily use.
+I build web apps and internal tools that people use every day, from custom apps and SaaS products to client dashboards, system integrations and AI features where they earn their place. I've delivered **7 client sites** since September 2025, and I have production tools in daily use.
 
 Before software I worked in operations, growth and client delivery, including founding a services business and growing it to AED 1.2M in revenue. That background shapes how I build: I start from the workflow someone actually needs, and I treat permissions, validation, error handling and accessibility as part of the feature rather than an afterthought.
 
 I use AI-assisted development every day, and I back it with code review, automated tests and manual verification before anything ships.
-
-## What I offer
-
-| Area | Services |
-| :--- | :--- |
-| **Software development** | Custom software, SaaS product development, web applications and websites, mobile apps, API and system integration, application modernization |
-| **Artificial intelligence** | AI strategy workshops and roadmaps, custom AI agents, AI features in existing products, rapid AI prototyping |
-| **Data and analytics** | Business intelligence and reporting, database design, optimization and administration |
-| **Cloud platform** | Azure migration and landing zones, Microsoft 365 migration, cloud architecture, DevOps and automation, backups and disaster recovery |
-| **Security** | Cloud security, data security and governance, identity and endpoint management, application security |
-| **Managed services** | Cloud, data and application support, website hosting and maintenance |
-
-**Industries:** finance and insurance, AEC and real estate, energy and utilities, healthcare, manufacturing, legal and professional services, retail and eCommerce, logistics, hospitality and travel, technology and SaaS, public sector and education, and nonprofits.
-
-Full service details at [reasonandrender.com](https://reasonandrender.com/).
 
 ## Selected work
 
@@ -50,7 +34,7 @@ All projects below are solo builds.
 | :--- | :--- | :--- | :--- |
 | **[Snapback](#snapback)** | Receipt capture and expense claims with AI field extraction | React, TanStack Start, Supabase, Azure AI | [Live](https://usesnapback.app/) |
 | **[Returns dashboard](#client-returns-and-approval-dashboard)** | Returns tracking and manufacturer approvals for a client | Next.js, Supabase, PostgreSQL | Private client app |
-| **[Reason & Render](#reason--render)** | Business website and customer support portal | Next.js, NextAuth, HubSpot | [Live](https://reasonandrender.com/) |
+| **[Reason & Render](#reason--render)** | Website and customer support portal (past project) | Next.js, NextAuth, HubSpot | Past project · [Site](https://reasonandrender.com/) |
 | **[PartsRelay](#partsrelay)** | React frontend for an automotive parts search platform, plus an Astro marketing site | React, TanStack Router, OpenAPI, Astro | [Live](https://site-mauve-seven-33.vercel.app/) |
 | **[Issue triage](#issue-triage)** | Agent, MCP server and review API that triage GitHub issues | Python, FastAPI, PostgreSQL, MCP | [Public](https://github.com/Ryan-W-Dev/issue-triage-agent) |
 | **[Portfolio](#portfolio)** | Portfolio and CV site with accessibility testing | Next.js, Motion, Playwright | [Live](https://ryanwynn.dev/) |
@@ -99,9 +83,9 @@ Private client application managing product returns from intake and inspection t
 
 ### Reason & Render
 
-Business website and customer support portal for my studio.
+I built this website and customer support portal for Reason & Render, a past project of mine.
 
-**Role:** Solo developer · **Status:** Live · [reasonandrender.com](https://reasonandrender.com/)
+**Role:** Solo developer · **Status:** Past project · [reasonandrender.com](https://reasonandrender.com/)
 
 - Support portal with Google and Microsoft sign-in, HubSpot ticketing and file attachments.
 - Validated server-side inquiry forms that send leads to HubSpot with source-page attribution and duplicate protection.
@@ -188,6 +172,6 @@ Public Python tools that label GitHub issues, check for duplicates and draft a f
 
 ## Get in touch
 
-I'm open to full-stack and AI/ML engineering roles, and to client projects across software, AI, data, cloud and security.
+I'm open to full-stack and AI/ML engineering roles, full-time or contract.
 
-[LinkedIn](https://www.linkedin.com/in/ryan-wynn-dev) · [Email](mailto:ryan.james.wynn@gmail.com) · [Portfolio](https://ryanwynn.dev/) · [Start a project](https://reasonandrender.com/contact/)
+[LinkedIn](https://www.linkedin.com/in/ryan-wynn-dev) · [Email](mailto:ryan.james.wynn@gmail.com) · [Portfolio](https://ryanwynn.dev/)
