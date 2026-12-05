@@ -33,7 +33,7 @@ All projects below are solo builds.
 | Project | What it does | Built with | Status |
 | :--- | :--- | :--- | :--- |
 | **[Snapback](#snapback)** | Receipt capture and expense claims with AI field extraction | React, TanStack Start, Supabase, Azure AI | [Live](https://usesnapback.app/) |
-| **[Returns dashboard](#client-returns-and-approval-dashboard)** | Returns tracking and manufacturer approvals for a client | Next.js, Supabase, PostgreSQL | Private client app |
+| **[Returns and warranty system](#returns-and-warranty-management-system)** | Returns and warranty management for a private client, from intake to closure | Next.js, Supabase, PostgreSQL | Private client app |
 | **[Reason & Render](#reason--render)** | Website and customer support portal (past project) | Next.js, NextAuth, HubSpot | Past project · [Site](https://reasonandrender.com/) |
 | **[PartsRelay](#partsrelay)** | React frontend for an automotive parts search platform, plus an Astro marketing site | React, TanStack Router, OpenAPI, Astro | [Live](https://site-mauve-seven-33.vercel.app/) |
 | **[Issue triage](#issue-triage)** | Agent, MCP server and review API that triage GitHub issues | Python, FastAPI, PostgreSQL, MCP | [Public](https://github.com/Ryan-W-Dev/issue-triage-agent) |
@@ -60,9 +60,9 @@ Receipt and reimbursement app for capturing documents, reviewing expenses and pr
 
 `React` `TypeScript` `TanStack Start` `Supabase` `Azure AI Document Intelligence` `PDF.js` `ExcelJS` `Vercel`
 
-### Client returns and approval dashboard
+### Returns and warranty management system
 
-Private client application managing product returns from intake and inspection through manufacturer review, shipment and closure. **Used daily by a 6-person team.**
+I built a returns and warranty management system for a private client. Each return moves from intake and inspection through manufacturer review, shipment and closure. **Used daily by a 6-person team.**
 
 **Role:** Solo developer · **Status:** Private client application (client identity withheld)
 
@@ -73,7 +73,7 @@ Private client application managing product returns from intake and inspection t
 <details>
 <summary>More detail</summary>
 
-- Central dashboard with searchable records, filters and return-status tracking.
+- Searchable return records with filters and status tracking.
 - Shipment statuses, dates and tracking references.
 - Excel and CSV exports for reporting.
 
@@ -167,7 +167,7 @@ Public Python tools that label GitHub issues, check for duplicates and draft a f
 | **Founder** | Smooth Sailing | Nov 2021 to Aug 2025 |
 | **Project Specialist** | Aspen Medical | Nov 2020 to Aug 2021 |
 
-- **Quantum Media ME:** signed 18 partnerships and built the team's internal tooling, including an operations dashboard, CRM integration with partner and campaign data, automated reporting scripts, and AI tooling used by the content team.
+- **Quantum Media ME:** signed 18 partnerships and built the team's internal operations tooling, which connects the CRM to partner and campaign data. I also wrote the scripts that automate reporting and built the AI tooling the content team uses.
 - **Smooth Sailing:** founded and ran a maritime services company, growing it to 8 retained clients and AED 1.2M in revenue; scoped client requirements and coordinated technical partners.
 - **Aspen Medical:** coordinated healthcare project deployments, timelines, documentation and stakeholder communication.
 
