@@ -1,7 +1,7 @@
 <h1 align="center">Ryan Wynn</h1>
 
 <p align="center">
-  <strong>Full-Stack Software Engineer · AI/ML Engineer</strong><br>
+  <strong>Full-Stack Software Engineer</strong><br>
   React · Next.js · TypeScript · Node.js · PostgreSQL · Supabase · Python
 </p>
 
