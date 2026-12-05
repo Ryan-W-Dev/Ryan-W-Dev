@@ -37,7 +37,7 @@ All projects below are solo builds.
 | **[Reason & Render](#reason--render)** | Website and customer support portal (past project) | Next.js, NextAuth, HubSpot | Past project · [Site](https://reasonandrender.com/) |
 | **[PartsRelay](#partsrelay)** | React frontend for an automotive parts search platform, plus an Astro marketing site | React, TanStack Router, OpenAPI, Astro | [Live](https://site-mauve-seven-33.vercel.app/) |
 | **[Issue triage](#issue-triage)** | Agent, MCP server and review API that triage GitHub issues | Python, FastAPI, PostgreSQL, MCP | [Public](https://github.com/Ryan-W-Dev/issue-triage-agent) |
-| **[Portfolio](#portfolio)** | Portfolio and CV site with accessibility testing | Next.js, Motion, Playwright | [Live](https://ryanwynn.dev/) |
+| **[Portfolio](#portfolio)** | Portfolio and CV site with custom GSAP and Lenis interactions | GSAP, Lenis, Vercel | [Live](https://ryanwynn.dev/) |
 
 ### Snapback
 
@@ -116,14 +116,15 @@ React frontend for an existing automotive parts backend, built from the product 
 
 ### Portfolio
 
-My portfolio and CV website.
+I built my portfolio and CV website as a static site on Vercel.
 
 **Role:** Solo developer · **Status:** Live · [ryanwynn.dev](https://ryanwynn.dev/)
 
-- Responsive layouts, a downloadable CV, and Motion interactions with reduced-motion support.
-- Keyboard navigation, visible focus states and structured data, verified with Playwright and BrowserStack.
+- Responsive layouts and a downloadable CV, with custom interactions in GSAP and Lenis that respect reduced-motion settings.
+- Keyboard controls for the project gallery and visible focus states, plus page metadata and structured data.
+- Every Vercel build runs automated checks on the page copy, local assets, the CV and HTTP behavior.
 
-`Next.js` `React` `TypeScript` `Tailwind CSS` `Motion` `Playwright` `Vercel`
+`HTML` `CSS` `JavaScript` `GSAP` `Lenis` `Vercel`
 
 ### Issue triage
 
@@ -148,11 +149,11 @@ Public Python tools that label GitHub issues, check for duplicates and draft a f
 | Area | Tools |
 | :--- | :--- |
 | **Languages** | TypeScript, JavaScript, Python, SQL, HTML, CSS |
-| **Frontend** | React, Next.js, TanStack Start, TanStack Router, TanStack Query, Tailwind CSS, shadcn/ui, Motion |
+| **Frontend** | React, Next.js, TanStack Start, TanStack Router, TanStack Query, Tailwind CSS, shadcn/ui, GSAP, Lenis |
 | **Backend and data** | Node.js, FastAPI, REST APIs, OpenAPI, PostgreSQL, Supabase |
 | **AI and integrations** | Azure AI Document Intelligence, Anthropic, MCP, LLM integrations, HubSpot, Postmark, PDF.js, ExcelJS |
 | **Auth and security** | Supabase Auth, NextAuth, OAuth, role-based access, multi-factor authentication |
-| **Testing** | Playwright, Vitest, BrowserStack, accessibility checks, database integration tests |
+| **Testing** | Playwright, Vitest, accessibility checks, database integration tests |
 | **Cloud and Microsoft** | Azure, Microsoft 365 |
 | **Delivery** | Git, GitHub Actions, Docker Compose, Vite, Bun, Vercel |
 | **Also used** | Tauri, Rust, Astro, Umbraco |
