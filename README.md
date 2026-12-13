@@ -166,11 +166,13 @@ Public Python tools that label GitHub issues, check for duplicates and draft a f
 | **Project Manager** | RedFilo Events GROUP | Nov 2024 to Apr 2026 |
 | **Founder** | Smooth Sailing | Nov 2021 to Aug 2025 |
 | **Project Specialist** | Aspen Medical | Nov 2020 to Aug 2021 |
+| **Fitness Class Instructor** | Haddins | Dec 2018 to Nov 2020 |
 
 - **Quantum Media ME:** signed partnerships and built the team's internal operations tooling, which connects the CRM to partner and campaign data. I also wrote the scripts that automate reporting and built the AI tooling the content team uses.
 - **RedFilo Events GROUP:** led client meetings and contracts, managed event design and implementation, and coordinated suppliers to keep schedules and setup on track.
 - **Smooth Sailing:** founded and ran a maritime services company, scoping client requirements and coordinating technical partners.
 - **Aspen Medical:** coordinated healthcare project deployments, timelines, documentation and stakeholder communication.
+- **Haddins:** led group fitness classes, planned daily workout sessions, and managed class schedules.
 
 ## Get in touch
 
