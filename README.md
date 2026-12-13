@@ -6,7 +6,7 @@
 </p>
 
 <p align="center">
-  Relocating to the United States · Authorized to work in the U.S. without sponsorship<br>
+  Based in St. Petersburg, Florida · Authorized to work in the U.S. without sponsorship<br>
   Open to full-time roles, contract work and project collaborations
 </p>
 
@@ -172,6 +172,6 @@ Public Python tools that label GitHub issues, check for duplicates and draft a f
 
 ## Get in touch
 
-I'm open to full-stack and AI/ML engineering roles, full-time or contract.
+I'm open to full-time or contract roles in full-stack and AI/ML engineering, operations, project coordination, partnerships, and business development.
 
 [LinkedIn](https://www.linkedin.com/in/ryan-wynn-dev) · [Email](mailto:ryan.james.wynn@gmail.com) · [Portfolio](https://ryanwynn.dev/)
