@@ -1,7 +1,7 @@
 <h1 align="center">Ryan Wynn</h1>
 
 <p align="center">
-  <strong>Full-Stack Software Engineer</strong><br>
+  <strong>Full-Stack Software Engineer | Operations & Partnerships</strong><br>
   React · Next.js · TypeScript · Node.js · PostgreSQL · Supabase · Python
 </p>
 
@@ -20,15 +20,15 @@
 
 ## About
 
-I build web apps and internal tools that people use every day, from custom apps and SaaS products to system integrations and AI features where they earn their place. I have production tools in daily use.
+I build production systems for daily business operations, from data models and role-based permissions to third-party integrations, audit trails, and failure handling. Most of my work covers document extraction, returns and warranty management, CRM pipelines, and human-in-the-loop AI tools.
 
-Before software I worked in operations, growth and client delivery, including founding and running a services business. That background shapes how I build: I start from the workflow someone actually needs, and I treat permissions, validation, error handling and accessibility as part of the feature rather than an afterthought.
+Before software engineering, I founded and ran a maritime services company and coordinated healthcare project deployments at Aspen Medical. I have also led partnerships and internal operations tooling at Quantum Media ME. Running operations and client delivery myself shapes how I build. I start with the workflow and the edge cases that break in real life, and I treat access control, validation, and recovery paths as core requirements.
 
-I use AI-assisted development every day, and I back it with code review, automated tests and manual verification before anything ships.
+I use AI-assisted development daily, backed by code review, automated database and auth tests, and manual verification before anything ships.
 
 ## Selected work
 
-All projects below are solo builds.
+Every system below was built and shipped solo.
 
 | Project | What it does | Built with | Status |
 | :--- | :--- | :--- | :--- |
@@ -41,7 +41,7 @@ All projects below are solo builds.
 
 ### Snapback
 
-Receipt and reimbursement app for capturing documents, reviewing expenses and preparing claims. **Running in production.**
+Production expense and reimbursement system with automated document extraction, human review queues, and formula-preserving Excel exports.
 
 **Role:** Solo developer · **Status:** Live · [usesnapback.app](https://usesnapback.app/)
 
@@ -62,7 +62,7 @@ Receipt and reimbursement app for capturing documents, reviewing expenses and pr
 
 ### Returns and warranty management system
 
-I built a returns and warranty management system for a private client. Each return moves from intake and inspection through manufacturer review, shipment and closure. **Used daily by the client's operations team.**
+Private-client returns and warranty management system running daily operations from intake and inspection through manufacturer review, shipment, and closure.
 
 **Role:** Solo developer · **Status:** Private client application (client identity withheld)
 
@@ -83,7 +83,7 @@ I built a returns and warranty management system for a private client. Each retu
 
 ### Reason & Render
 
-I built this website and customer support portal for Reason & Render, a past project of mine.
+Customer support portal and Umbraco site migration for Reason & Render, integrating SSO, HubSpot ticketing, and validated lead pipelines.
 
 **Role:** Solo developer · **Status:** Past project · [reasonandrender.com](https://reasonandrender.com/)
 
@@ -116,7 +116,7 @@ React frontend for an existing automotive parts backend, built from the product 
 
 ### Portfolio
 
-I built my portfolio and CV website as a static site on Vercel.
+Static portfolio and CV site on Vercel with custom GSAP and Lenis interactions and automated build-time verification.
 
 **Role:** Solo developer · **Status:** Live · [ryanwynn.dev](https://ryanwynn.dev/)
 
@@ -141,7 +141,7 @@ Public Python tools that label GitHub issues, check for duplicates and draft a f
 ## Currently building
 
 - **Windows quoting and document tool:** desktop app in Tauri, Rust, React and TypeScript with Word and PDF templates, quote calculations, saved drafts, document versioning and PDF/DOCX export.
-- **Learning:** completed the Zero To Mastery Complete Python Developer certificate (July 2026). Now going deeper on machine learning, backend engineering, testing, SQL, and data structures and algorithms.
+- **Focus areas:** backend architecture, SQL, and automated testing.
 
 ## Tech stack
 
@@ -172,6 +172,6 @@ Public Python tools that label GitHub issues, check for duplicates and draft a f
 
 ## Get in touch
 
-I'm open to full-time or contract roles in full-stack and AI/ML engineering, operations, project coordination, partnerships, and business development.
+I'm open to full-time or contract roles in full-stack and AI engineering, operations, project coordination, partnerships, and business development.
 
 [LinkedIn](https://www.linkedin.com/in/ryan-wynn-dev) · [Email](mailto:ryan.james.wynn@gmail.com) · [Portfolio](https://ryanwynn.dev/)
